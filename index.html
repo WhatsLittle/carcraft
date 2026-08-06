@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarCraft | Oficina Mecânica</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container">
+            <a href="#" class="logo">Car<span>Craft</span></a>
+            
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Diferenciais</a></li>
+                    <li><a href="#contato" class="btn" id="btn-nav">Fale Conosco</a></li>
+                </ul>
+            </nav>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content hero-card">
+                <h1>Performance e <span>Segurança</span> Para O Seu Veículo</h1>
+                <p>A CarCraft é especialista em manutenção preventiva e corretiva de importados e nacionais. Equipamentos de ponta e engenharia mecânica de alta fidelidade.</p>
+                <a href="#contato" class="btn">Agendar Serviço</a>
+            </div>
+        </div>
+    </section>
+
+            <!-- SEÇÃO SERVIÇOS -->
+    <section class="services reveal" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <p>O que fazemos de melhor</p>
+                <h2>Nossos Serviços</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Serviço 1 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1677009539663-194ea4fa705a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI0NXx8fGVufDB8fHx8fA%3D%3D" alt="Mecânica Geral">
+                    </div>
+                    <div class="service-info">
+                        <h3>Mecânica Geral</h3>
+                        <p>Reparos de motor, suspensão, freios ABS e embreagem com peças homologadas.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 180,00</div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de agendar o serviço de Mecânica Geral.">Agendar pelo WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1663047434864-f530401e9ce9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8T0JEMiUyMFNjYW5uZXIlMjBjYXJ8ZW58MHx8MHx8fDA%3D" alt="Diagnóstico Avançado">
+                    </div>
+                    <div class="service-info">
+                        <h3>Diagnóstico Avançado</h3>
+                        <p>Rastreamento eletrônico computadorizado para identificar falhas ocultas com scanner de ponta.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 120,00</div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de agendar o serviço de Diagnóstico Avançado.">Agendar pelo WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1636740659486-3cde6eba6371?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMzfHx8ZW58MHx8fHx8" alt="Estética & Lavagem">
+                    </div>
+                    <div class="service-info">
+                        <h3>Estética & Lavagem</h3>
+                        <p>Detalhamento automotivo completo, higienização interna profunda e polimento técnico.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 90,00</div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de agendar o serviço de Estética & Lavagem.">Agendar pelo WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PRODUTOS -->
+    <section class="products reveal" id="produtos">
+        <div class="container">
+            <div class="section-header">
+                <p>Nossa Vitrine</p>
+                <h2>Produtos Premium</h2>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="product-badge">Destaque</span>
+                        <img src="https://images.unsplash.com/photo-1590227763209-821c686b932f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Óleo Sintético">
+                    </div>
+                    <div class="product-info">
+                        <h3>Óleos Sintéticos Homologados</h3>
+                        <p>Máxima proteção para motores modernos, com lubrificantes das melhores marcas do mercado.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 69,90 <span class="unit">/ litro</span></div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de comprar Óleos Sintéticos Homologados.">Comprar via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1577374559110-9315afb7f944?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fGZ1ZWwlMjBhZGRpdGl2ZXxlbnwwfHwwfHx8MA%3D%3D" alt="Aditivo de Combustível">
+                    </div>
+                    <div class="product-info">
+                        <h3>Aditivos de Sistema de Injeção</h3>
+                        <p>Limpeza profunda de bicos injetores e válvulas, restaurando a potência original do motor.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 38,00</div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de comprar Aditivos de Sistema de Injeção.">Comprar via WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586717056756-6ec619908bd3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Kit Estética">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kits de Estética & Ceras</h3>
+                        <p>Produtos profissionais de lavagem a seco, ceras de carnaúba e panos especiais de microfibra.</p>
+                        <div class="product-price"><span class="starting-text">A partir de</span> R$ 45,00</div>
+                        <a href="#" class="btn btn-product btn-whatsapp" data-mensagem="Olá, gostaria de comprar Kits de Estética & Ceras.">Comprar via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SEÇÃO DIFERENCIAIS -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-content">
+                    <h2>Por que escolher a CarCraft?</h2>
+                    <p>Construímos nossa reputação baseada na transparência radical e excelência técnica. Cada veículo passa por uma rigorosa inspeção digital antes e depois de qualquer intervenção.</p>
+                    <p>Nossa equipe recebe treinamento contínuo direto das principais montadoras globais para garantir o melhor tratamento para o seu motor.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="15">0</h3>
+                            <p>Anos de Experiência</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="8000">0</h3>
+                            <p>Carros Atendidos</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="counter" data-target="100">0</h3>
+                            <p>% Garantia de Peças</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>4.9</h3>
+                            <p>Avaliação Google</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- SEÇÃO GALERIA ANTES E DEPOIS -->
+    <section class="gallery reveal" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <p>Resultados Reais</p>
+                <h2>Antes & Depois</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Caso 1 -->
+                <div class="gallery-item">
+                    <div class="gallery-images">
+                        <div class="img-box">
+                            <span class="img-tag label-before">Antes</span>
+                            <img src="https://images.unsplash.com/photo-1767340077961-105c33d63feb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fG1vdG9yJTIwc3VqbyUyMGRlJTIwY2Fycm98ZW58MHx8MHx8fDA%3D" alt="Motor Sujo">
+                        </div>
+                        <div class="img-box">
+                            <span class="img-tag label-after">Depois</span>
+                            <img src="https://images.unsplash.com/photo-1746014994933-4c0c10434882?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fG1vdG9yJTIwbGltcG8lMjBkZSUyMGNhcnJvfGVufDB8fDB8fHww" alt="Motor Limpo">
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Detalhamento de Motor</h3>
+                        <p>Remoção completa de oxidação, graxa acumulada e vitrificação de plásticos/borrachas.</p>
+                    </div>
+                </div>
+
+                <!-- Caso 2 -->
+                <div class="gallery-item">
+                    <div class="gallery-images">
+                        <div class="img-box">
+                            <span class="img-tag label-before">Antes</span>
+                            <img src="https://images.unsplash.com/photo-1583068672296-a6b989ea1961?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Farol Fosco">
+                        </div>
+                        <div class="img-box">
+                            <span class="img-tag label-after">Depois</span>
+                            <img src="https://plus.unsplash.com/premium_photo-1694352399287-4e05fea25c84?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fHw%3D" alt="Farol Revitalizado">
+                        </div>
+                    </div>
+                    <div class="gallery-info">
+                        <h3>Revitalização de Faróis</h3>
+                        <p>Lixamento técnico e aplicação de verniz contra raios UV, recuperando 100% da luminosidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- SEÇÃO DE DEPOIMENTOS (Carrossel) -->
+    <section class="testimonials reveal" id="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <p>Quem já experimentou</p>
+                <h2>Avaliações dos Clientes</h2>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-track" id="carousel-track">
+                    <!-- Depoimento 1 -->
+                    <div class="testimonial-card active">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="comment">"Serviço impecável. Levei meu importado para diagnóstico eletrônico e resolveram um problema que três oficinas não achavam. Transparência nota 10."</p>
+                        <h4>Carlos Eduardo</h4>
+                        <span>Dono de uma BMW 320i</span>
+                    </div>
+                    <!-- Depoimento 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="comment">"O atendimento pelo WhatsApp foi super rápido. Comprei as palhetas e o óleo premium, agendei a troca e o carro ficou pronto antes do prazo."</p>
+                        <h4>Mariana Costa</h4>
+                        <span>Dona de um Honda Civic</span>
+                    </div>
+                </div>
+                
+                <!-- Controles do Carrossel -->
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prev-btn">◀</button>
+                    <button class="carousel-btn" id="next-btn">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BARRA DE COOKIES E PRIVACIDADE -->
+    <div class="cookie-box" id="cookie-box">
+        <div class="cookie-content">
+            <p>Utilizamos cookies para garantir que você tenha a melhor experiência em nosso site. Ao continuar navegando, você concorda com nossa política de privacidade.</p>
+            <button class="btn" id="accept-cookies" style="padding: 10px 20px; font-size: 14px;">Aceitar</button>
+        </div>
+    </div>
+
+        <!-- SEÇÃO FAQ (Perguntas Frequentes) -->
+    <section class="faq reveal" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <p>Dúvidas comuns</p>
+                <h2>Perguntas Frequentes</h2>
+            </div>
+
+            <div class="faq-container">
+                <!-- Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Preciso agendar horário ou posso levar o carro direto?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Para garantir a excelência técnica e o cumprimento rigoroso dos prazos, trabalhamos prioritariamente com agendamento prévio. No entanto, em casos de emergência (pane ou guincho), recebemos o veículo para triagem imediata.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Vocês trabalham com peças originais ou paralelas?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Trabalhamos exclusivamente com peças originais de fábrica ou de marcas homologadas pelas montadoras (Genuínas/Premium). Todas as peças utilizadas acompanham nota fiscal e garantia integral da oficina e do fabricante.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como funciona o orçamento e a aprovação de serviços?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Após a inspeção digital e passagem do scanner, geramos um orçamento detalhado e enviamos direto no seu WhatsApp com fotos e vídeos explicativos. Nenhum serviço ou troca de peça é executado sem a sua autorização prévia por escrito.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais são as formas de pagamento aceitas?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceitamos Pix, cartões de débito e parcelamos em até 10x sem juros nos cartões de crédito (conforme o valor do serviço). Para faturamento corporativo (frotas), consulte nossas condições comerciais com nossos analistas via WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="contato">
+        <div class="container">
+            <h2>Pronto para dar o melhor para o seu carro?</h2>
+            <p>Fale diretamente com nosso chefe de oficina via WhatsApp e faça um orçamento preliminar sem compromisso.</p>
+            <a href="#" class="btn btn-whatsapp" data-mensagem="Olá, gostaria de fazer um orçamento preliminar sem compromisso.">Chamar no WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CarCraft - Todos os direitos reservados.</p>
+            <p>Desenvolvido por <a href="#" class="developer-link btn-whatsapp" data-mensagem="Olá Little Code! Vi o projeto da CarCraft e gostaria de fazer um orçamento de site.">Little Code</a>.</p>
+        </div>
+    </footer>
+
+     <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="#" class="whatsapp-float btn-whatsapp" data-mensagem="Olá, gostaria de tirar uma dúvida sobre os serviços da CarCraft.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="30" height="30" fill="currentColor">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-117zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
