@@ -439,10 +439,11 @@ nav a:hover {
     SEÇÃO CTA
    =================================== */
 .cta {
-    padding: 80px 0;
-    background: linear-gradient(rgba(255, 204, 0, 0.95), rgba(255, 204, 0, 0.95)),
-                url('https://unsplash.com') center/cover;
-    color: #000000;
+    padding: 100px 0;
+
+    background: linear-gradient(rgba(15, 18, 20, 0.88)),
+                url('https://images.unsplash.com/photo-1615633387537-d60733be3b0b?w=1200&auto=format&fit=crop&q=80') center/cover no-repeat;
+    color: var(--text-white);
     text-align: center;
 }
 
@@ -450,6 +451,7 @@ nav a:hover {
     font-size: 40px;
     text-transform: uppercase;
     margin-bottom: 15px;
+    color: var(--primary);
 }
 
 .cta p {
@@ -457,17 +459,18 @@ nav a:hover {
     max-width: 600px;
     margin: 0 auto 30px auto;
     font-weight: 600;
+    color: var(--text-gray);
 }
 
 .cta .btn {
-    background-color: #000000;
-    color: var(--primary);
+    background-color: var(--primary);
+    color: #000000;
 }
 
 .cta .btn:hover {
     background-color: transparent;
-    color: #000000;
-    border-color: #000000;
+    color: var(--primary);
+    border-color: var(--primary);
 }
 
 /* ===================================
@@ -485,6 +488,39 @@ footer .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+.social-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid var(--primary);
+    transition: var(--transition);
+}
+
+.social-links a {
+    color: var(--text-gray);
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-links:hover,
+.social-links:focus-within {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.social-links:hover a,
+.social-links:focus-within a {
+    color: var(--text-white);
+}
+
+.social-links a:hover {
+    color: var(--primary); 
+    transform: translateY(-3px);
 }
 
 /* ===================================
