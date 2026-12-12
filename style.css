@@ -149,7 +149,8 @@ nav a:hover {
     HERO
    =================================== */
 .hero {
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   align-items: center;
   position: relative;
@@ -224,7 +225,7 @@ nav a:hover {
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 30px;
 }
 
@@ -359,14 +360,14 @@ nav a:hover {
 
 .stat-item {
   background-color: var(--bg-dark);
-  padding: 30px;
+  padding: 30px 16px;
   border-radius: 4px;
   text-align: center;
   border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .stat-item h3 {
-  font-size: 42px;
+  font-size: clamp(28px, 7vw, 42px);
   color: var(--primary);
   margin-bottom: 5px;
 }
@@ -388,7 +389,7 @@ nav a:hover {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(450px, 100%), 1fr));
   gap: 40px;
 }
 
@@ -472,29 +473,27 @@ nav a:hover {
 .carousel-container {
   max-width: 800px;
   margin: 0 auto;
-  position: relative;
-  overflow: hidden;
   text-align: center;
 }
 
 .carousel-track {
-  display: flex;
-  position: relative;
-  height: 250px;
+  display: grid;
 }
 
 .testimonial-card {
-  min-width: 100%;
-  position: absolute;
   opacity: 0;
-  transition: opacity 0.5s ease-in-out;
+  visibility: hidden;
+  transition:
+    opacity 0.5s ease-in-out,
+    visibility 0.5s;
   background-color: var(--bg-card);
   padding: 40px;
   border-radius: 8px;
+  grid-area: 1 / 1;
 }
 
 .testimonial-card.active {
-  position: relative;
+  visibility: visible;
   opacity: 1;
 }
 
@@ -832,8 +831,24 @@ footer .container {
     font-size: 18px;
   }
 
+  .hero {
+    padding-bottom: 40px;
+  }
+
+  .hero-card {
+    padding: 28px 22px;
+  }
+
   .hero h1 {
     font-size: 34px;
+  }
+
+  .testimonial-card {
+    padding: 28px 20px;
+  }
+
+  .comment {
+    font-size: 16px;
   }
 
   .cta h2 {
@@ -853,8 +868,8 @@ footer .container {
   }
 }
 
-@media (max-width: 500px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 28px;
   }
 }
