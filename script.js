@@ -137,20 +137,3 @@ if (acceptBtn) {
         if (cookieBox) cookieBox.classList.remove('show');
     });
 }
-
-// LÓGICA INTEGRADA DO WHATSAPP
-const whatsappNumber = "5511999999999";
-
-const whatsappLinks = document.querySelectorAll('.btn-whatsapp');
-
-whatsappLinks.forEach(link => {
-    link.addEventListener('click', (event) => {
-        event.preventDefault();
-        
-        const customMessage = link.getAttribute('data-mensagem');
-        const encodedMessage = encodeURIComponent(customMessage);
-        const whatsappUrl = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodedMessage}`;
-        
-        window.open(whatsappUrl, '_blank');
-    });
-});
