@@ -16,7 +16,13 @@
         <div class="container">
             <a href="#" class="logo">Car<span>Craft</span></a>
             
-            <nav id="nav-menu">
+            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <nav id="nav-menu" aria-label="Menu principal">
                 <ul>
                     <li><a href="#">Início</a></li>
                     <li><a href="#servicos">Serviços</a></li>
@@ -25,12 +31,6 @@
                     <li><a href="#contato" class="btn btn-nav">Fale Conosco</a></li>
                 </ul>
             </nav>
-
-            <div class="menu-toggle" id="mobile-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
         </div>
     </header>
 

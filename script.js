@@ -11,17 +11,28 @@ window.addEventListener('scroll', () => {
 //  Menu Hambúrguer Responsivo (Mobile)
 const menuToggle = document.getElementById('mobile-menu');
 const navMenu = document.getElementById('nav-menu');
+
+function toggleMenu(open) {
+    navMenu.classList.toggle('active', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
+
 menuToggle.addEventListener('click', () => {
-    navMenu.classList.toggle('active');
-    menuToggle.classList.toggle('open');
+    const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+    toggleMenu(!isOpen);
 });
 
 const navLinks = document.querySelectorAll('#nav-menu a');
 navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-        navMenu.classList.remove('active');
-        menuToggle.classList.remove('open');
-    });
+    link.addEventListener('click', () => toggleMenu(false));
+});
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+        toggleMenu(false);
+        menuToggle.focus();
+    }
 });
 
 //  Efeito de Contador Animado
