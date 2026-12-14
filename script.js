@@ -114,26 +114,3 @@ faqQuestions.forEach(question => {
         }
     });
 });
-
-
-// Lógica do Aviso de Cookies (LGPD)
-const cookieBox = document.getElementById('cookie-box');
-const acceptBtn = document.getElementById('accept-cookies');
-
-// Mostra a barra de cookies após 2 segundos se o usuário ainda não tiver aceitado
-window.addEventListener('DOMContentLoaded', () => {
-    const cookiesAccepted = localStorage.getItem('cookies-accepted');
-    if (!cookiesAccepted) {
-        setTimeout(() => {
-            cookieBox.classList.add('show');
-        }, 2000);
-    }
-});
-
-// Salva a escolha do usuário no navegador e esconde o aviso
-if (acceptBtn) {
-    acceptBtn.addEventListener('click', () => {
-        localStorage.setItem('cookies-accepted', 'true');
-        if (cookieBox) cookieBox.classList.remove('show');
-    });
-}

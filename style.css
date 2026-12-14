@@ -733,42 +733,6 @@ footer .container {
 }
 
 /* ===================================
-    AVISO DE COOKIES
-   =================================== */
-.cookie-box {
-  position: fixed;
-  bottom: -100px;
-  left: 0;
-  width: 100%;
-  background-color: rgba(23, 27, 30, 0.98);
-  backdrop-filter: blur(10px);
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-  padding: 20px 0;
-  z-index: 10000;
-  transition: bottom 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.cookie-box.show {
-  bottom: 0;
-}
-
-.cookie-content {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-}
-
-.cookie-content p {
-  color: var(--text-gray);
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-/* ===================================
     SCROLL REVEAL
    =================================== */
 .reveal {
@@ -859,12 +823,6 @@ footer .container {
     flex-direction: column;
     gap: 20px;
     text-align: center;
-  }
-
-  .cookie-content {
-    flex-direction: column;
-    text-align: center;
-    gap: 15px;
   }
 }
 
