@@ -94,34 +94,3 @@ prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
 
 // Troca automática de slide a cada 5 segundos
 setInterval(() => showSlide(currentSlide + 1), 5000);
-
-//  Lógica do Accordion (FAQ)
-const faqQuestions = document.querySelectorAll('.faq-question');
-
-faqQuestions.forEach(question => {
-    question.addEventListener('click', () => {
-        const item = question.parentElement;
-        const answer = question.nextElementSibling;
-
-        // Se o item já está ativo, fecha ele
-        if (item.classList.contains('active')) {
-            item.classList.remove('active');
-            answer.style.maxHeight = null;
-            question.querySelector('.faq-icon').innerText = '+';
-        } else {
-
-            // Apenas um FAQ ativo por vez
-            document.querySelectorAll('.faq-item').forEach(otherItem => {
-                if (otherItem !== item) {
-                    otherItem.classList.remove('active');
-                    otherItem.querySelector('.faq-answer').style.maxHeight = null;
-                    otherItem.querySelector('.faq-icon').innerText = '+';
-                }
-            });
-
-            item.classList.add('active');
-            answer.style.maxHeight = answer.scrollHeight + "px"; 
-            question.querySelector('.faq-icon').innerText = '−'; 
-        }
-    });
-});

@@ -583,20 +583,21 @@ nav a:hover {
 }
 
 .faq-question {
-  width: 100%;
-  background: transparent;
-  border: none;
   color: var(--text-white);
   padding: 24px;
   font-family: "Montserrat", sans-serif;
   font-size: 16px;
   font-weight: 600;
-  text-align: left;
   cursor: pointer;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
+  list-style: none;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
 }
 
 .faq-question:hover {
@@ -609,10 +610,15 @@ nav a:hover {
   transition: var(--transition);
 }
 
+.faq-icon::before {
+  content: "+";
+}
+
+.faq-item[open] .faq-icon::before {
+  content: "−";
+}
+
 .faq-answer {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.3s ease-out;
   background-color: rgba(0, 0, 0, 0.2);
 }
 
@@ -623,12 +629,28 @@ nav a:hover {
   line-height: 1.6;
 }
 
-.faq-item.active {
+.faq-item[open] {
   border-color: rgba(255, 204, 0, 0.3);
 }
 
-.faq-item.active .faq-icon {
+.faq-item[open] .faq-icon {
   color: var(--text-white);
+}
+
+.faq-item[open] .faq-answer {
+  animation: faq-fade-in 0.3s ease-out;
+}
+
+@keyframes faq-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* ===================================
