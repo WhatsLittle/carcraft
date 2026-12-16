@@ -78,10 +78,18 @@ const counterObserver = new IntersectionObserver((entries) => {
 counters.forEach(counter => counterObserver.observe(counter));
 
 // Lógica do Carrossel de Depoimentos
+const carousel = document.querySelector('.carousel-container');
+const track = document.getElementById('carousel-track');
 const slides = document.querySelectorAll('.testimonial-card');
-const nextBtn = document.getElementById('next-btn');
 const prevBtn = document.getElementById('prev-btn');
+const pauseBtn = document.getElementById('pause-btn');
+const nextBtn = document.getElementById('next-btn');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 let currentSlide = 0;
+let autoplayTimer = null;
+let pausedByUser = prefersReducedMotion;
+let pausedByInteraction = false;
 
 function showSlide(index) {
     slides[currentSlide].classList.remove('active');
@@ -89,8 +97,62 @@ function showSlide(index) {
     slides[currentSlide].classList.add('active');
 }
 
-nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
-prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
+function startAutoplay() {
+    clearInterval(autoplayTimer);
 
-// Troca automática de slide a cada 5 segundos
-setInterval(() => showSlide(currentSlide + 1), 5000);
+    if (pausedByUser || pausedByInteraction || document.hidden) {
+        track.setAttribute('aria-live', 'polite');
+        return;
+    }
+
+    track.setAttribute('aria-live', 'off');
+    autoplayTimer = setInterval(() => showSlide(currentSlide + 1), 6000);
+}
+
+function updatePauseButton() {
+    pauseBtn.setAttribute('aria-label', pausedByUser ? 'Retomar troca automática' : 'Pausar troca automática');
+    pauseBtn.querySelector('span').textContent = pausedByUser ? '▷' : '❚❚';
+}
+
+prevBtn.addEventListener('click', () => {
+    showSlide(currentSlide - 1);
+    startAutoplay();
+});
+
+nextBtn.addEventListener('click', () => {
+    showSlide(currentSlide + 1);
+    startAutoplay();
+});
+
+pauseBtn.addEventListener('click', () => {
+    pausedByUser = !pausedByUser;
+    updatePauseButton();
+    startAutoplay();
+});
+
+carousel.addEventListener('mouseenter', () => {
+    pausedByInteraction = true;
+    startAutoplay();
+});
+
+carousel.addEventListener('mouseleave', () => {
+    pausedByInteraction = carousel.contains(document.activeElement);
+    startAutoplay();
+});
+
+carousel.addEventListener('focusin', () => {
+    pausedByInteraction = true;
+    startAutoplay();
+});
+
+carousel.addEventListener('focusout', (event) => {
+    if (!carousel.contains(event.relatedTarget)) {
+        pausedByInteraction = carousel.matches(':hover');
+        startAutoplay();
+    }
+});
+
+document.addEventListener('visibilitychange', startAutoplay);
+
+updatePauseButton();
+startAutoplay();

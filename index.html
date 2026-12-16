@@ -234,17 +234,17 @@
                 <h2>Avaliações dos Clientes</h2>
             </div>
 
-            <div class="carousel-container">
-                <div class="carousel-track" id="carousel-track">
+            <div class="carousel-container" role="region" aria-roledescription="carrossel" aria-label="Avaliações dos clientes">
+                <div class="carousel-track" id="carousel-track" aria-live="off">
                     <!-- Depoimento 1 -->
-                    <div class="testimonial-card active">
+                    <div class="testimonial-card active" role="group" aria-roledescription="depoimento" aria-label="1 de 2">
                         <div class="stars">⭐⭐⭐⭐⭐</div>
                         <p class="comment">"Serviço impecável. Levei meu importado para diagnóstico eletrônico e resolveram um problema que três oficinas não achavam. Transparência nota 10."</p>
                         <h4>Carlos Eduardo</h4>
                         <span>Dono de uma BMW 320i</span>
                     </div>
                     <!-- Depoimento 2 -->
-                    <div class="testimonial-card">
+                    <div class="testimonial-card" role="group" aria-roledescription="depoimento" aria-label="2 de 2">
                         <div class="stars">⭐⭐⭐⭐⭐</div>
                         <p class="comment">"O atendimento pelo WhatsApp foi super rápido. Comprei as palhetas e o óleo premium, agendei a troca e o carro ficou pronto antes do prazo."</p>
                         <h4>Mariana Costa</h4>
@@ -254,8 +254,15 @@
                 
                 <!-- Controles do Carrossel -->
                 <div class="carousel-controls">
-                    <button class="carousel-btn" id="prev-btn">◀</button>
-                    <button class="carousel-btn" id="next-btn">▶</button>
+                    <button class="carousel-btn" id="prev-btn" type="button" aria-label="Depoimento anterior">
+                        <span aria-hidden="true">◀</span>
+                    </button>
+                    <button class="carousel-btn" id="pause-btn" type="button" aria-label="Pausar troca automática">
+                        <span aria-hidden="true">❚❚</span>
+                    </button>
+                    <button class="carousel-btn" id="next-btn" type="button" aria-label="Próximo depoimento">
+                        <span aria-hidden="true">▶</span>
+                    </button>
                 </div>
             </div>
         </div>
