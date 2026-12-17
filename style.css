@@ -235,18 +235,8 @@ nav a:hover {
 }
 
 /* ===================================
-    SERVIÇOS & PRODUTOS
+    CABEÇALHO DAS SEÇÕES
    =================================== */
-.services {
-  padding: 100px 0;
-  background-color: var(--bg-dark);
-}
-
-.products {
-  padding: 100px 0;
-  background-color: #121619;
-}
-
 .section-header {
   text-align: center;
   margin-bottom: 60px;
@@ -264,6 +254,19 @@ nav a:hover {
 .section-header h2 {
   font-size: 36px;
   text-transform: uppercase;
+}
+
+/* ===================================
+    SERVIÇOS & PRODUTOS
+   =================================== */
+.services {
+  padding: 100px 0;
+  background-color: var(--bg-dark);
+}
+
+.products {
+  padding: 100px 0;
+  background-color: #121619;
 }
 
 .card-grid {
@@ -407,16 +410,25 @@ nav a:hover {
   border-radius: 4px;
   text-align: center;
   border: 1px solid rgba(255, 255, 255, 0.05);
+  /* no html o dt vem antes; aqui o número sobe */
+  display: flex;
+  flex-direction: column-reverse;
 }
 
-.stat-item h3 {
+.stat-item dd {
   font-size: clamp(28px, 7vw, 42px);
   color: var(--primary);
   margin-bottom: 5px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
 }
 
-.stat-item p {
-  margin-bottom: 0;
+.stat-item dd span {
+  font-family: inherit;
+}
+
+/* o * do topo dá Open Sans ao span; aqui ele herda a fonte do dd */
+.stat-item dt {
   font-size: 14px;
   font-weight: 600;
   color: var(--text-white);
@@ -553,12 +565,15 @@ nav a:hover {
   margin-bottom: 20px;
 }
 
-.testimonial-card h4 {
+.client-name {
   font-size: 16px;
   color: var(--text-white);
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
 }
 
-.testimonial-card span {
+.client-car {
   font-size: 13px;
   color: var(--primary);
 }
