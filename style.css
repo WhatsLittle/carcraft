@@ -428,11 +428,11 @@ nav a:hover {
   font-weight: 700;
 }
 
+/* o * do topo dá Open Sans ao span; aqui ele herda a fonte do dd */
 .stat-item dd span {
   font-family: inherit;
 }
 
-/* o * do topo dá Open Sans ao span; aqui ele herda a fonte do dd */
 .stat-item dt {
   font-size: 14px;
   font-weight: 600;
