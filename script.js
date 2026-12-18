@@ -1,7 +1,5 @@
 // Preferência de movimento reduzido (contador e carrossel)
-const prefersReducedMotion = window.matchMedia(
-  "(prefers-reduced-motion: reduce)",
-).matches;
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Avisa ao CSS que o JS está ativo
 document.documentElement.classList.add("js");
@@ -128,10 +126,7 @@ function startAutoplay() {
 }
 
 function updatePauseButton() {
-  pauseBtn.setAttribute(
-    "aria-label",
-    pausedByUser ? "Retomar troca automática" : "Pausar troca automática",
-  );
+  pauseBtn.setAttribute("aria-label", pausedByUser ? "Retomar troca automática" : "Pausar troca automática");
   pauseBtn.querySelector("span").textContent = pausedByUser ? "▷" : "❚❚";
 }
 
