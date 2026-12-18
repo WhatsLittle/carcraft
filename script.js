@@ -1,3 +1,9 @@
+// Preferência de movimento reduzido (contador e carrossel)
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Avisa ao CSS que o JS está ativo
+document.documentElement.classList.add('js');
+
 //  Efeito do Header ao rolar a página (Scroll)
 const header = document.getElementById('header');
 window.addEventListener('scroll', () => {
@@ -39,6 +45,11 @@ document.addEventListener('keydown', (event) => {
 const counters = document.querySelectorAll('.counter');
 const speed = 100;
 const startCounting = (counter) => {
+    if (prefersReducedMotion) {
+        counter.innerText = counter.getAttribute('data-target');
+        return;
+    }
+
     const updateCount = () => {
         const target = parseInt(counter.getAttribute('data-target'));
         const count = parseInt(counter.innerText);
@@ -84,7 +95,6 @@ const slides = document.querySelectorAll('.testimonial-card');
 const prevBtn = document.getElementById('prev-btn');
 const pauseBtn = document.getElementById('pause-btn');
 const nextBtn = document.getElementById('next-btn');
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let currentSlide = 0;
 let autoplayTimer = null;
@@ -114,6 +124,11 @@ function updatePauseButton() {
     pauseBtn.querySelector('span').textContent = pausedByUser ? '▷' : '❚❚';
 }
 
+function hasKeyboardFocus() {
+    const focused = document.activeElement;
+    return carousel.contains(focused) && focused.matches(':focus-visible');
+}
+
 prevBtn.addEventListener('click', () => {
     showSlide(currentSlide - 1);
     startAutoplay();
@@ -136,12 +151,12 @@ carousel.addEventListener('mouseenter', () => {
 });
 
 carousel.addEventListener('mouseleave', () => {
-    pausedByInteraction = carousel.contains(document.activeElement);
+    pausedByInteraction = hasKeyboardFocus();
     startAutoplay();
 });
 
 carousel.addEventListener('focusin', () => {
-    pausedByInteraction = true;
+    pausedByInteraction = hasKeyboardFocus() || carousel.matches(':hover');
     startAutoplay();
 });
 
