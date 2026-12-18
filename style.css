@@ -769,10 +769,18 @@ footer address {
 .footer-link {
   color: var(--text-white);
   transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .footer-link:hover {
   color: var(--primary);
+}
+
+.footer-icon {
+  color: #25d366;
+  flex-shrink: 0;
 }
 
 .footer-bottom {
