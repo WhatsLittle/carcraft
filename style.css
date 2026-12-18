@@ -75,6 +75,11 @@ a {
   white-space: nowrap;
 }
 
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
 /* ===================================
     BOTÕES
    =================================== */
@@ -492,13 +497,13 @@ nav a:hover {
 
 .label-before {
   left: 12px;
-  background-color: #e53e3e;
+  background-color: #c53030;
   color: #fff;
 }
 
 .label-after {
   right: 12px;
-  background-color: #38a169;
+  background-color: #2f855a;
   color: #fff;
 }
 
@@ -912,5 +917,23 @@ footer .container {
 @media (max-width: 400px) {
   .hero h1 {
     font-size: 28px;
+  }
+}
+
+/* ===================================
+    MOVIMENTO REDUZIDO
+   =================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  /* !important para vencer as transições de qualquer componente */
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
