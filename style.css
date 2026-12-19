@@ -823,7 +823,6 @@ footer address {
 }
 
 .social-links a:hover {
-  color: var(--primary);
   transform: translateY(-3px);
 }
 
