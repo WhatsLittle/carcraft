@@ -43,6 +43,7 @@ Em vez de reescrever tudo de uma vez, revisei o código por etapas, uma melhoria
 - Descrição para o Google e prévia com foto ao compartilhar o link.
 - Ícone na aba do navegador, mapa do site e página de erro 404 personalizada.
 - Publicação em domínio próprio, com HTTPS.
+- Site cadastrado no Google Search Console, com o mapa do site enviado.
 
 ### Conteúdo e cuidado com direitos
 - Rodapé com endereço, horário e contato.
