@@ -89,6 +89,7 @@ No site publicado, os arquivos chegam pela internet, e o Lighthouse simula um ce
 carcraft/
 ├── docs/          → imagens deste README
 ├── index.html     → página principal
+├── og-image.jpg   → imagem do cartão de compartilhamento
 ├── 404.html       → página de erro
 ├── style.css      → estilos
 ├── script.js      → interações (menu, carrossel e contadores)
